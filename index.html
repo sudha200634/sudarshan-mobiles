@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sudarshan Mobiles – Premium Smartphones at Best Prices</title>
+  <meta name="description" content="Welcome to Sudarshan Mobiles! Explore premium Samsung, Apple, Vivo, Oppo, Redmi, and Xiaomi smartphones at amazing prices. Visit us for the best deals and expert guidance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <div class="logo-icon">📱</div>
+        <div class="logo-text">
+          <span class="logo-name">Sudarshan</span>
+          <span class="logo-sub">Mobiles</span>
+        </div>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#brands" class="nav-link" id="nav-brands">Brands</a></li>
+        <li><a href="#phones" class="nav-link" id="nav-phones">Phones</a></li>
+        <li><a href="#offers" class="nav-link" id="nav-offers">Offers</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>Now in Stock – Latest 2026 Models</span>
+      </div>
+      <h1 class="hero-title">
+        Welcome to<br />
+        <span class="gradient-text">Sudarshan Mobiles!</span>
+      </h1>
+      <p class="hero-desc">
+        We have everything you need — from <strong>premium Samsung &amp; Apple</strong> phones to the latest models from
+        <strong>Vivo, Oppo, Redmi &amp; Xiaomi</strong> that offer amazing features at
+        <strong>budget-friendly prices.</strong>
+      </p>
+      <p class="hero-tagline">Come explore our collection and let our staff help you find your perfect phone!</p>
+      <div class="hero-actions">
+        <a href="#phones" class="btn btn-primary" id="hero-explore-btn">
+          <span>Explore Collection</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline" id="hero-contact-btn">Visit Store</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="500">0</span><span>+</span>
+          <span class="stat-label">Phone Models</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="6">0</span><span>+</span>
+          <span class="stat-label">Top Brands</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="10000">0</span><span>+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-showcase">
+        <div class="phone-mockup phone-main" id="phoneMain">
+          <div class="phone-screen">
+            <div class="screen-content">
+              <div class="screen-time">9:41</div>
+              <div class="screen-icons">
+                <div class="s-icon" style="background:#1a73e8">📷</div>
+                <div class="s-icon" style="background:#ea4335">▶️</div>
+                <div class="s-icon" style="background:#34a853">💬</div>
+                <div class="s-icon" style="background:#fbbc04">🎵</div>
+              </div>
+              <div class="screen-bar"></div>
+            </div>
+          </div>
+          <div class="phone-notch"></div>
+          <div class="phone-btn-side"></div>
+        </div>
+        <div class="phone-mockup phone-side-left">
+          <div class="phone-screen"><div class="screen-content small"></div></div>
+          <div class="phone-notch small"></div>
+        </div>
+        <div class="phone-mockup phone-side-right">
+          <div class="phone-screen"><div class="screen-content small"></div></div>
+          <div class="phone-notch small"></div>
+        </div>
+        <div class="glow-ring glow-1"></div>
+        <div class="glow-ring glow-2"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- BRANDS SECTION -->
+  <section class="brands-section" id="brands">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Our Brands</span>
+        <h2 class="section-title">Top Brands, <span class="gradient-text">Best Prices</span></h2>
+        <p class="section-subtitle">We carry the most trusted smartphone brands in India</p>
+      </div>
+      <div class="brands-grid">
+        <div class="brand-card" id="brand-samsung">
+          <div class="brand-icon">🌀</div>
+          <span class="brand-name">Samsung</span>
+          <span class="brand-models">Galaxy Series</span>
+        </div>
+        <div class="brand-card" id="brand-apple">
+          <div class="brand-icon"></div>
+          <span class="brand-name">Apple</span>
+          <span class="brand-models">iPhone Series</span>
+        </div>
+        <div class="brand-card" id="brand-vivo">
+          <div class="brand-icon">🔵</div>
+          <span class="brand-name">Vivo</span>
+          <span class="brand-models">V & Y Series</span>
+        </div>
+        <div class="brand-card" id="brand-oppo">
+          <div class="brand-icon">🟢</div>
+          <span class="brand-name">Oppo</span>
+          <span class="brand-models">Find & Reno Series</span>
+        </div>
+        <div class="brand-card" id="brand-redmi">
+          <div class="brand-icon">🔴</div>
+          <span class="brand-name">Redmi</span>
+          <span class="brand-models">Note & Poco Series</span>
+        </div>
+        <div class="brand-card" id="brand-xiaomi">
+          <div class="brand-icon">🟠</div>
+          <span class="brand-name">Xiaomi</span>
+          <span class="brand-models">Mi & 14 Series</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PHONES CATALOG -->
+  <section class="phones-section" id="phones">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Our Collection</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Smartphones</span></h2>
+        <p class="section-subtitle">Hand-picked latest models for every budget</p>
+      </div>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All</button>
+        <button class="filter-btn" data-filter="Samsung" id="filter-samsung">Samsung</button>
+        <button class="filter-btn" data-filter="Apple" id="filter-apple">Apple</button>
+        <button class="filter-btn" data-filter="Vivo" id="filter-vivo">Vivo</button>
+        <button class="filter-btn" data-filter="Oppo" id="filter-oppo">Oppo</button>
+        <button class="filter-btn" data-filter="Redmi" id="filter-redmi">Redmi</button>
+        <button class="filter-btn" data-filter="Xiaomi" id="filter-xiaomi">Xiaomi</button>
+      </div>
+      <div class="phones-grid" id="phonesGrid"></div>
+    </div>
+  </section>
+
+  <!-- OFFERS SECTION -->
+  <section class="offers-section" id="offers">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Special Deals</span>
+        <h2 class="section-title">Exclusive <span class="gradient-text">Offers</span></h2>
+        <p class="section-subtitle">Limited time deals you don't want to miss</p>
+      </div>
+      <div class="offers-grid">
+        <div class="offer-card offer-emi" id="offer-emi">
+          <div class="offer-icon">💳</div>
+          <h3>Easy EMI</h3>
+          <p>0% interest EMI available on all phones above ₹10,000. Flexible tenure from 3 to 24 months.</p>
+          <span class="offer-tag">No Cost EMI</span>
+        </div>
+        <div class="offer-card offer-exchange" id="offer-exchange">
+          <div class="offer-icon">🔄</div>
+          <h3>Exchange Offer</h3>
+          <p>Get up to ₹8,000 off on your new phone when you exchange your old device. All brands accepted.</p>
+          <span class="offer-tag">Up to ₹8,000 Off</span>
+        </div>
+        <div class="offer-card offer-warranty" id="offer-warranty">
+          <div class="offer-icon">🛡️</div>
+          <h3>Extended Warranty</h3>
+          <p>Get 1 additional year of warranty on select models. Screen damage coverage also available.</p>
+          <span class="offer-tag">1 Year Extra</span>
+        </div>
+        <div class="offer-card offer-bundle" id="offer-bundle">
+          <div class="offer-icon">🎁</div>
+          <h3>Bundle Deal</h3>
+          <p>Buy any phone above ₹15,000 and get free earphones + screen guard + back cover worth ₹999.</p>
+          <span class="offer-tag">Free Accessories</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US SECTION -->
+  <section class="why-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">The <span class="gradient-text">Sudarshan</span> Promise</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" id="why-genuine">
+          <div class="why-icon">✅</div>
+          <h4>100% Genuine</h4>
+          <p>Every phone is officially authorized and comes with a brand warranty.</p>
+        </div>
+        <div class="why-card" id="why-price">
+          <div class="why-icon">💰</div>
+          <h4>Best Price Guaranteed</h4>
+          <p>We match any local competitor price. Walk in and get the best deal.</p>
+        </div>
+        <div class="why-card" id="why-expert">
+          <div class="why-icon">🧑‍💼</div>
+          <h4>Expert Guidance</h4>
+          <p>Our trained staff helps you choose the right phone for your needs and budget.</p>
+        </div>
+        <div class="why-card" id="why-service">
+          <div class="why-icon">🔧</div>
+          <h4>After-Sales Service</h4>
+          <p>Free setup assistance and post-purchase support for all customers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">Visit Us</span>
+        <h2 class="section-title">Find <span class="gradient-text">Our Store</span></h2>
+        <p class="section-subtitle">Come see us in person — we'd love to help you find your perfect phone</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item" id="contact-address">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>Sudarshan Mobiles, Main Market,<br/>Your City, India</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-hours">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Store Hours</h4>
+              <p>Mon – Sat: 9:00 AM – 9:00 PM<br/>Sunday: 10:00 AM – 7:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Call Us</h4>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="contact-item" id="contact-whatsapp">
+            <div class="contact-icon">💬</div>
+            <div>
+              <h4>WhatsApp</h4>
+              <p>Chat with us for quick queries</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map-placeholder">
+          <div class="map-box">
+            <div class="map-pin-anim">
+              <div class="map-pin">📍</div>
+              <div class="map-ripple"></div>
+            </div>
+            <p class="map-label">Sudarshan Mobiles</p>
+            <p class="map-sublabel">Your Neighbourhood Phone Store</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <div class="logo-icon">📱</div>
+          <div class="logo-text">
+            <span class="logo-name">Sudarshan</span>
+            <span class="logo-sub">Mobiles</span>
+          </div>
+        </div>
+        <p class="footer-desc">Your trusted partner for premium smartphones at the best prices. Visit us today!</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#brands">Brands</a></li>
+          <li><a href="#phones">Phones</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-brands-list">
+        <h4>Brands We Carry</h4>
+        <ul>
+          <li>Samsung</li>
+          <li>Apple (iPhone)</li>
+          <li>Vivo</li>
+          <li>Oppo</li>
+          <li>Redmi</li>
+          <li>Xiaomi</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Sudarshan Mobiles. All rights reserved. | Crafted with ❤️ for our valued customers.</p>
+    </div>
+  </footer>
+
+  <!-- PHONE DETAIL MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box" id="modalBox">
+      <button class="modal-close" id="modalClose">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- SCROLL TO TOP -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
